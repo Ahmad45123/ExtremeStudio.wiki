@@ -32,3 +32,5 @@
 **Color picker** - _Easily and interactively work with colors_
 
 **Dialog maker** - _End of cryptic. Fill&Insert_
+
+**Code snippets** - _Save your frequently used snippets and share it through scripts_
