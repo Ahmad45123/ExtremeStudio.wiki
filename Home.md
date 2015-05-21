@@ -5,8 +5,8 @@
 
 ## Features
 
-* Project System
-* Better Include List
+* [Project System](https://github.com/JohnyMac/ExtremeStudio/wiki#project-system)
+* [Better Include List](https://github.com/JohnyMac/ExtremeStudio/wiki#better-include-list)
 * Bunch of tools for better scripting
 * More comming soon!
 
